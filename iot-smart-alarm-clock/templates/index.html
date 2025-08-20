@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IoT Smart Alarm Clock</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .btn {
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 16px;
+            margin: 10px;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+        .btn-stop {
+            background-color: #f44336;
+        }
+    </style>
+</head>
+<body>
+    <h1>IoT Smart Alarm Clock</h1>
+    <form method="POST">
+        <label for="alarm_time">Enter Alarm Time (HH:MM):</label>
+        <input type="time" id="alarm_time" name="alarm_time" required>
+        <br><br>
+        <button class="btn" type="submit" name="set_alarm">Set Alarm</button>
+        <button class="btn btn-stop" type="submit" name="stop_alarm">Stop Alarm</button>
+    </form>
+    <h2>Current Alarm Status: {{ alarm_status }}</h2>
+</body>
+</html>
